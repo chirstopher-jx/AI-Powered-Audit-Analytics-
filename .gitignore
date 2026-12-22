@@ -1,0 +1,40 @@
+
+# macOS
+.DS_Store
+
+# Excel temporary files
+~$*.xlsx
+~$*.xlsm
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Sensitive configuration
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+
+# macOS
+.DS_Store
+
+# Excel temporary files
+~$*.xlsx
+~$*.xlsm
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Sensitive configuration
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
