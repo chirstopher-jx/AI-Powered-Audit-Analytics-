@@ -1,0 +1,39 @@
+scenario_type,record_reference,expected_detection
+Duplicate invoice,INV000125,Duplicate invoice ID/number
+Duplicate invoice,INV001040,Duplicate invoice ID/number
+Duplicate invoice,INV002222,Duplicate invoice ID/number
+Duplicate invoice,INV003333,Duplicate invoice ID/number
+Duplicate invoice,INV004444,Duplicate invoice ID/number
+Weekend transaction,INV000013,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000014,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000016,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000017,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000022,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000028,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000030,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000034,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000039,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000046,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000047,Invoice date falls on Saturday or Sunday
+Weekend transaction,INV000049,Invoice date falls on Saturday or Sunday
+Unusual manual journal,MJ-2025-001,"Manual source, selected high-risk poster, and/or year-end posting date"
+Unusual manual journal,MJ-2025-002,"Manual source, selected high-risk poster, and/or year-end posting date"
+Unusual manual journal,MJ-2025-003,"Manual source, selected high-risk poster, and/or year-end posting date"
+Unusual manual journal,MJ-2025-004,"Manual source, selected high-risk poster, and/or year-end posting date"
+Unusual manual journal,MJ-2025-005,"Manual source, selected high-risk poster, and/or year-end posting date"
+Unusual manual journal,MJ-2025-006,"Manual source, selected high-risk poster, and/or year-end posting date"
+Unusual manual journal,MJ-2025-007,"Manual source, selected high-risk poster, and/or year-end posting date"
+Unusual manual journal,MJ-2025-008,"Manual source, selected high-risk poster, and/or year-end posting date"
+Revenue spike,2025-11,November revenue elevated by design
+Round-number transaction,INV000010,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000011,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000012,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000013,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000014,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000015,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000016,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000017,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000018,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000019,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000020,Invoice amount is an exact multiple of RM500
+Round-number transaction,INV000021,Invoice amount is an exact multiple of RM500

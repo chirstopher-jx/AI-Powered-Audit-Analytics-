@@ -1,0 +1,501 @@
+customer_id,customer_name,customer_segment,state,credit_limit_myr,customer_since,customer_status
+CUST0001,Customer 0001 Sdn. Bhd.,Retail,Kuala Lumpur,100000,2022-01-31,Active
+CUST0002,Customer 0002 Sdn. Bhd.,Corporate,Selangor,100000,2019-12-23,Active
+CUST0003,Customer 0003 Sdn. Bhd.,Retail,Kuala Lumpur,5000,2021-06-14,Active
+CUST0004,Customer 0004,Retail,Sabah,10000,2023-09-15,Active
+CUST0005,Customer 0005 Sdn. Bhd.,SME,Kuala Lumpur,10000,2023-09-28,Active
+CUST0006,Customer 0006 Sdn. Bhd.,Corporate,Penang,20000,2020-02-23,Active
+CUST0007,Customer 0007 Sdn. Bhd.,Retail,Negeri Sembilan,20000,2021-12-19,Active
+CUST0008,Customer 0008,Online,Sabah,5000,2023-03-31,Active
+CUST0009,Customer 0009 Sdn. Bhd.,SME,Sarawak,20000,2021-02-26,Active
+CUST0010,Customer 0010 Sdn. Bhd.,Retail,Penang,20000,2019-11-23,Active
+CUST0011,Customer 0011 Sdn. Bhd.,Retail,Melaka,20000,2024-02-01,Active
+CUST0012,Customer 0012,SME,Johor,20000,2022-12-26,Active
+CUST0013,Customer 0013 Sdn. Bhd.,SME,Selangor,50000,2020-12-01,Active
+CUST0014,Customer 0014 Sdn. Bhd.,Corporate,Johor,30000,2023-04-04,Active
+CUST0015,Customer 0015 Sdn. Bhd.,Corporate,Negeri Sembilan,5000,2021-07-27,Active
+CUST0016,Customer 0016,SME,Melaka,20000,2019-09-29,Active
+CUST0017,Customer 0017 Sdn. Bhd.,SME,Penang,100000,2024-08-06,Active
+CUST0018,Customer 0018 Sdn. Bhd.,Online,Johor,20000,2020-07-25,Active
+CUST0019,Customer 0019 Sdn. Bhd.,SME,Sarawak,30000,2023-06-24,Active
+CUST0020,Customer 0020,Corporate,Sabah,30000,2020-01-08,Active
+CUST0021,Customer 0021 Sdn. Bhd.,Retail,Johor,100000,2020-10-17,Active
+CUST0022,Customer 0022 Sdn. Bhd.,Online,Sarawak,5000,2023-04-26,Active
+CUST0023,Customer 0023 Sdn. Bhd.,Online,Sabah,20000,2019-02-17,Active
+CUST0024,Customer 0024,Retail,Sabah,20000,2022-10-25,Active
+CUST0025,Customer 0025 Sdn. Bhd.,Online,Johor,30000,2019-01-14,Inactive
+CUST0026,Customer 0026 Sdn. Bhd.,SME,Sabah,10000,2024-09-10,Active
+CUST0027,Customer 0027 Sdn. Bhd.,SME,Sabah,50000,2021-03-25,Active
+CUST0028,Customer 0028,Corporate,Sabah,50000,2019-01-03,Active
+CUST0029,Customer 0029 Sdn. Bhd.,Online,Kuala Lumpur,5000,2023-01-26,Active
+CUST0030,Customer 0030 Sdn. Bhd.,SME,Penang,5000,2021-09-13,Active
+CUST0031,Customer 0031 Sdn. Bhd.,Retail,Selangor,100000,2024-06-13,Active
+CUST0032,Customer 0032,Corporate,Johor,100000,2024-04-30,Active
+CUST0033,Customer 0033 Sdn. Bhd.,Corporate,Perak,50000,2023-09-30,Inactive
+CUST0034,Customer 0034 Sdn. Bhd.,Corporate,Perak,30000,2023-03-10,Active
+CUST0035,Customer 0035 Sdn. Bhd.,Online,Selangor,10000,2021-07-09,Active
+CUST0036,Customer 0036,Retail,Sarawak,50000,2021-07-31,Active
+CUST0037,Customer 0037 Sdn. Bhd.,Retail,Selangor,100000,2019-08-30,Active
+CUST0038,Customer 0038 Sdn. Bhd.,Retail,Negeri Sembilan,5000,2021-09-01,Active
+CUST0039,Customer 0039 Sdn. Bhd.,Online,Penang,50000,2020-06-25,Active
+CUST0040,Customer 0040,Online,Penang,30000,2023-07-26,Active
+CUST0041,Customer 0041 Sdn. Bhd.,Retail,Melaka,20000,2023-10-01,Active
+CUST0042,Customer 0042 Sdn. Bhd.,Retail,Selangor,5000,2023-07-08,Active
+CUST0043,Customer 0043 Sdn. Bhd.,Retail,Penang,10000,2021-02-18,Active
+CUST0044,Customer 0044,Corporate,Melaka,10000,2022-02-14,Active
+CUST0045,Customer 0045 Sdn. Bhd.,Retail,Pahang,50000,2020-02-06,Active
+CUST0046,Customer 0046 Sdn. Bhd.,Retail,Selangor,10000,2020-11-12,Active
+CUST0047,Customer 0047 Sdn. Bhd.,Online,Penang,30000,2019-08-29,Active
+CUST0048,Customer 0048,Retail,Melaka,20000,2024-02-07,Active
+CUST0049,Customer 0049 Sdn. Bhd.,Online,Johor,10000,2022-04-30,Active
+CUST0050,Customer 0050 Sdn. Bhd.,Retail,Sarawak,100000,2019-09-07,Active
+CUST0051,Customer 0051 Sdn. Bhd.,Retail,Kuala Lumpur,50000,2024-05-06,Active
+CUST0052,Customer 0052,Corporate,Kuala Lumpur,50000,2019-11-25,Active
+CUST0053,Customer 0053 Sdn. Bhd.,Retail,Sarawak,5000,2021-08-21,Active
+CUST0054,Customer 0054 Sdn. Bhd.,Corporate,Sarawak,50000,2019-06-12,Active
+CUST0055,Customer 0055 Sdn. Bhd.,Online,Sarawak,50000,2022-07-19,Active
+CUST0056,Customer 0056,Corporate,Negeri Sembilan,10000,2021-12-23,Active
+CUST0057,Customer 0057 Sdn. Bhd.,SME,Pahang,20000,2019-10-25,Active
+CUST0058,Customer 0058 Sdn. Bhd.,Retail,Selangor,50000,2021-05-23,Active
+CUST0059,Customer 0059 Sdn. Bhd.,Corporate,Negeri Sembilan,5000,2021-09-27,Active
+CUST0060,Customer 0060,Corporate,Pahang,50000,2022-05-24,Active
+CUST0061,Customer 0061 Sdn. Bhd.,Retail,Sabah,20000,2020-02-29,Active
+CUST0062,Customer 0062 Sdn. Bhd.,Corporate,Perak,5000,2020-03-14,Active
+CUST0063,Customer 0063 Sdn. Bhd.,Corporate,Perak,20000,2021-05-12,Active
+CUST0064,Customer 0064,Corporate,Perak,50000,2024-06-24,Active
+CUST0065,Customer 0065 Sdn. Bhd.,Retail,Selangor,100000,2023-10-01,Active
+CUST0066,Customer 0066 Sdn. Bhd.,Retail,Kuala Lumpur,20000,2020-06-19,Active
+CUST0067,Customer 0067 Sdn. Bhd.,SME,Johor,100000,2023-12-15,Active
+CUST0068,Customer 0068,Online,Sabah,5000,2020-04-03,Active
+CUST0069,Customer 0069 Sdn. Bhd.,Corporate,Sabah,5000,2023-02-21,Active
+CUST0070,Customer 0070 Sdn. Bhd.,Corporate,Melaka,10000,2019-06-21,Active
+CUST0071,Customer 0071 Sdn. Bhd.,Retail,Negeri Sembilan,10000,2021-10-19,Active
+CUST0072,Customer 0072,SME,Sabah,30000,2020-09-25,Active
+CUST0073,Customer 0073 Sdn. Bhd.,Corporate,Johor,10000,2023-08-16,Active
+CUST0074,Customer 0074 Sdn. Bhd.,SME,Melaka,100000,2021-10-13,Active
+CUST0075,Customer 0075 Sdn. Bhd.,Retail,Melaka,5000,2024-04-11,Active
+CUST0076,Customer 0076,Online,Negeri Sembilan,20000,2021-07-21,Active
+CUST0077,Customer 0077 Sdn. Bhd.,Corporate,Melaka,20000,2022-02-15,Active
+CUST0078,Customer 0078 Sdn. Bhd.,SME,Negeri Sembilan,100000,2024-09-17,Active
+CUST0079,Customer 0079 Sdn. Bhd.,SME,Kuala Lumpur,5000,2021-12-05,Active
+CUST0080,Customer 0080,SME,Kuala Lumpur,5000,2023-11-15,Active
+CUST0081,Customer 0081 Sdn. Bhd.,SME,Melaka,50000,2024-09-25,Active
+CUST0082,Customer 0082 Sdn. Bhd.,Corporate,Perak,5000,2023-11-22,Active
+CUST0083,Customer 0083 Sdn. Bhd.,Corporate,Negeri Sembilan,30000,2019-10-14,Active
+CUST0084,Customer 0084,SME,Sarawak,20000,2020-05-25,Active
+CUST0085,Customer 0085 Sdn. Bhd.,SME,Sabah,20000,2023-07-31,Active
+CUST0086,Customer 0086 Sdn. Bhd.,SME,Sabah,10000,2021-02-24,Active
+CUST0087,Customer 0087 Sdn. Bhd.,Online,Johor,50000,2022-05-17,Active
+CUST0088,Customer 0088,Retail,Perak,20000,2021-05-10,Active
+CUST0089,Customer 0089 Sdn. Bhd.,SME,Pahang,30000,2023-12-17,Active
+CUST0090,Customer 0090 Sdn. Bhd.,Online,Johor,100000,2019-12-14,Active
+CUST0091,Customer 0091 Sdn. Bhd.,SME,Selangor,10000,2022-06-25,Active
+CUST0092,Customer 0092,Corporate,Johor,5000,2019-07-09,Active
+CUST0093,Customer 0093 Sdn. Bhd.,Online,Sarawak,5000,2024-02-09,Active
+CUST0094,Customer 0094 Sdn. Bhd.,Corporate,Melaka,30000,2023-06-25,Active
+CUST0095,Customer 0095 Sdn. Bhd.,Retail,Selangor,30000,2021-06-15,Active
+CUST0096,Customer 0096,Online,Kuala Lumpur,50000,2021-10-17,Active
+CUST0097,Customer 0097 Sdn. Bhd.,Retail,Pahang,10000,2024-03-18,Active
+CUST0098,Customer 0098 Sdn. Bhd.,SME,Pahang,50000,2024-08-29,Active
+CUST0099,Customer 0099 Sdn. Bhd.,Online,Johor,100000,2024-04-28,Active
+CUST0100,Customer 0100,Corporate,Perak,50000,2024-06-07,Active
+CUST0101,Customer 0101 Sdn. Bhd.,SME,Pahang,5000,2022-03-16,Active
+CUST0102,Customer 0102 Sdn. Bhd.,SME,Negeri Sembilan,50000,2019-11-27,Active
+CUST0103,Customer 0103 Sdn. Bhd.,Corporate,Melaka,100000,2020-09-17,Active
+CUST0104,Customer 0104,Retail,Melaka,30000,2022-09-17,Active
+CUST0105,Customer 0105 Sdn. Bhd.,Online,Kuala Lumpur,10000,2023-09-17,Active
+CUST0106,Customer 0106 Sdn. Bhd.,Retail,Sarawak,30000,2024-05-07,Active
+CUST0107,Customer 0107 Sdn. Bhd.,SME,Perak,30000,2023-09-13,Active
+CUST0108,Customer 0108,Corporate,Pahang,10000,2022-01-22,Active
+CUST0109,Customer 0109 Sdn. Bhd.,Retail,Melaka,20000,2023-07-15,Active
+CUST0110,Customer 0110 Sdn. Bhd.,Online,Johor,50000,2019-04-21,Active
+CUST0111,Customer 0111 Sdn. Bhd.,Retail,Selangor,100000,2023-10-22,Active
+CUST0112,Customer 0112,Online,Johor,5000,2021-12-01,Active
+CUST0113,Customer 0113 Sdn. Bhd.,Corporate,Pahang,20000,2022-10-14,Active
+CUST0114,Customer 0114 Sdn. Bhd.,Online,Perak,30000,2021-10-30,Active
+CUST0115,Customer 0115 Sdn. Bhd.,Online,Kuala Lumpur,100000,2019-08-02,Inactive
+CUST0116,Customer 0116,SME,Penang,100000,2019-10-09,Active
+CUST0117,Customer 0117 Sdn. Bhd.,Retail,Kuala Lumpur,10000,2021-03-27,Active
+CUST0118,Customer 0118 Sdn. Bhd.,Corporate,Penang,10000,2024-04-23,Active
+CUST0119,Customer 0119 Sdn. Bhd.,Corporate,Pahang,100000,2021-11-15,Active
+CUST0120,Customer 0120,Corporate,Sarawak,50000,2020-04-14,Active
+CUST0121,Customer 0121 Sdn. Bhd.,Corporate,Perak,5000,2019-04-16,Active
+CUST0122,Customer 0122 Sdn. Bhd.,Online,Melaka,100000,2021-03-23,Active
+CUST0123,Customer 0123 Sdn. Bhd.,Corporate,Selangor,100000,2022-05-20,Active
+CUST0124,Customer 0124,Retail,Sarawak,5000,2022-11-23,Active
+CUST0125,Customer 0125 Sdn. Bhd.,SME,Selangor,50000,2022-10-29,Active
+CUST0126,Customer 0126 Sdn. Bhd.,Online,Pahang,5000,2023-11-11,Inactive
+CUST0127,Customer 0127 Sdn. Bhd.,Online,Johor,30000,2020-12-22,Active
+CUST0128,Customer 0128,SME,Sarawak,50000,2024-06-03,Active
+CUST0129,Customer 0129 Sdn. Bhd.,SME,Negeri Sembilan,10000,2019-12-21,Active
+CUST0130,Customer 0130 Sdn. Bhd.,Online,Penang,30000,2023-04-02,Active
+CUST0131,Customer 0131 Sdn. Bhd.,Online,Negeri Sembilan,10000,2024-06-20,Active
+CUST0132,Customer 0132,SME,Negeri Sembilan,20000,2022-02-05,Active
+CUST0133,Customer 0133 Sdn. Bhd.,Corporate,Selangor,10000,2023-07-23,Active
+CUST0134,Customer 0134 Sdn. Bhd.,Corporate,Pahang,100000,2024-07-03,Active
+CUST0135,Customer 0135 Sdn. Bhd.,Retail,Selangor,20000,2021-06-26,Active
+CUST0136,Customer 0136,Corporate,Perak,100000,2023-02-20,Active
+CUST0137,Customer 0137 Sdn. Bhd.,SME,Melaka,100000,2022-09-16,Active
+CUST0138,Customer 0138 Sdn. Bhd.,Online,Perak,20000,2021-10-26,Active
+CUST0139,Customer 0139 Sdn. Bhd.,Corporate,Negeri Sembilan,5000,2021-01-28,Active
+CUST0140,Customer 0140,Online,Perak,100000,2022-03-05,Inactive
+CUST0141,Customer 0141 Sdn. Bhd.,Corporate,Perak,10000,2023-01-18,Active
+CUST0142,Customer 0142 Sdn. Bhd.,Retail,Sabah,10000,2022-01-28,Active
+CUST0143,Customer 0143 Sdn. Bhd.,Retail,Sabah,20000,2020-06-01,Active
+CUST0144,Customer 0144,Online,Selangor,5000,2022-03-10,Active
+CUST0145,Customer 0145 Sdn. Bhd.,Online,Negeri Sembilan,10000,2019-07-30,Active
+CUST0146,Customer 0146 Sdn. Bhd.,Online,Selangor,5000,2023-06-30,Active
+CUST0147,Customer 0147 Sdn. Bhd.,Retail,Johor,10000,2022-05-29,Active
+CUST0148,Customer 0148,Corporate,Selangor,50000,2023-09-01,Active
+CUST0149,Customer 0149 Sdn. Bhd.,Corporate,Sabah,30000,2024-01-20,Active
+CUST0150,Customer 0150 Sdn. Bhd.,SME,Sarawak,30000,2022-06-04,Active
+CUST0151,Customer 0151 Sdn. Bhd.,Retail,Sarawak,100000,2020-02-11,Active
+CUST0152,Customer 0152,Corporate,Penang,20000,2019-11-29,Active
+CUST0153,Customer 0153 Sdn. Bhd.,Corporate,Sabah,5000,2020-10-03,Active
+CUST0154,Customer 0154 Sdn. Bhd.,Online,Sarawak,30000,2022-04-07,Active
+CUST0155,Customer 0155 Sdn. Bhd.,SME,Perak,100000,2024-02-03,Active
+CUST0156,Customer 0156,Corporate,Perak,100000,2021-03-21,Active
+CUST0157,Customer 0157 Sdn. Bhd.,Corporate,Johor,20000,2020-08-05,Active
+CUST0158,Customer 0158 Sdn. Bhd.,Corporate,Perak,50000,2022-03-28,Active
+CUST0159,Customer 0159 Sdn. Bhd.,Online,Perak,100000,2023-07-07,Active
+CUST0160,Customer 0160,Online,Pahang,5000,2019-06-13,Active
+CUST0161,Customer 0161 Sdn. Bhd.,SME,Sarawak,20000,2019-04-16,Active
+CUST0162,Customer 0162 Sdn. Bhd.,Retail,Perak,50000,2019-06-14,Active
+CUST0163,Customer 0163 Sdn. Bhd.,Corporate,Pahang,50000,2023-12-17,Active
+CUST0164,Customer 0164,Corporate,Sarawak,30000,2024-07-07,Inactive
+CUST0165,Customer 0165 Sdn. Bhd.,Online,Negeri Sembilan,30000,2022-09-27,Active
+CUST0166,Customer 0166 Sdn. Bhd.,Retail,Johor,20000,2023-08-14,Active
+CUST0167,Customer 0167 Sdn. Bhd.,SME,Melaka,50000,2019-05-31,Active
+CUST0168,Customer 0168,SME,Perak,20000,2020-04-19,Inactive
+CUST0169,Customer 0169 Sdn. Bhd.,Online,Sabah,5000,2024-03-07,Active
+CUST0170,Customer 0170 Sdn. Bhd.,Corporate,Sabah,20000,2024-08-03,Active
+CUST0171,Customer 0171 Sdn. Bhd.,Retail,Penang,20000,2020-06-20,Active
+CUST0172,Customer 0172,Online,Pahang,5000,2019-04-29,Inactive
+CUST0173,Customer 0173 Sdn. Bhd.,Corporate,Johor,20000,2019-02-26,Active
+CUST0174,Customer 0174 Sdn. Bhd.,Retail,Penang,5000,2024-03-05,Active
+CUST0175,Customer 0175 Sdn. Bhd.,Corporate,Pahang,100000,2022-04-10,Active
+CUST0176,Customer 0176,SME,Melaka,30000,2024-04-18,Active
+CUST0177,Customer 0177 Sdn. Bhd.,Corporate,Melaka,10000,2024-09-12,Active
+CUST0178,Customer 0178 Sdn. Bhd.,Corporate,Selangor,20000,2023-08-27,Active
+CUST0179,Customer 0179 Sdn. Bhd.,SME,Kuala Lumpur,20000,2022-05-07,Active
+CUST0180,Customer 0180,Online,Johor,30000,2024-06-06,Active
+CUST0181,Customer 0181 Sdn. Bhd.,Online,Pahang,20000,2021-02-11,Inactive
+CUST0182,Customer 0182 Sdn. Bhd.,Corporate,Sarawak,30000,2021-08-14,Active
+CUST0183,Customer 0183 Sdn. Bhd.,Online,Kuala Lumpur,20000,2024-04-21,Active
+CUST0184,Customer 0184,Online,Melaka,100000,2020-09-15,Active
+CUST0185,Customer 0185 Sdn. Bhd.,Retail,Johor,50000,2022-09-21,Active
+CUST0186,Customer 0186 Sdn. Bhd.,Online,Selangor,50000,2024-02-15,Active
+CUST0187,Customer 0187 Sdn. Bhd.,Corporate,Melaka,100000,2020-09-24,Active
+CUST0188,Customer 0188,SME,Negeri Sembilan,50000,2023-06-17,Active
+CUST0189,Customer 0189 Sdn. Bhd.,SME,Sabah,30000,2022-07-21,Active
+CUST0190,Customer 0190 Sdn. Bhd.,Online,Sabah,5000,2019-10-08,Active
+CUST0191,Customer 0191 Sdn. Bhd.,SME,Penang,100000,2020-01-06,Active
+CUST0192,Customer 0192,Retail,Selangor,30000,2020-11-12,Active
+CUST0193,Customer 0193 Sdn. Bhd.,Retail,Kuala Lumpur,20000,2019-08-18,Active
+CUST0194,Customer 0194 Sdn. Bhd.,SME,Melaka,10000,2021-09-27,Active
+CUST0195,Customer 0195 Sdn. Bhd.,Corporate,Johor,10000,2019-11-20,Active
+CUST0196,Customer 0196,Online,Sarawak,100000,2021-09-13,Active
+CUST0197,Customer 0197 Sdn. Bhd.,Corporate,Penang,30000,2021-11-06,Active
+CUST0198,Customer 0198 Sdn. Bhd.,Retail,Pahang,20000,2020-10-09,Active
+CUST0199,Customer 0199 Sdn. Bhd.,SME,Sarawak,20000,2023-10-04,Active
+CUST0200,Customer 0200,Online,Perak,10000,2023-04-25,Active
+CUST0201,Customer 0201 Sdn. Bhd.,Retail,Penang,30000,2023-01-10,Active
+CUST0202,Customer 0202 Sdn. Bhd.,SME,Kuala Lumpur,100000,2023-06-10,Active
+CUST0203,Customer 0203 Sdn. Bhd.,Retail,Sarawak,100000,2024-07-27,Active
+CUST0204,Customer 0204,SME,Penang,50000,2022-12-14,Active
+CUST0205,Customer 0205 Sdn. Bhd.,Corporate,Sarawak,20000,2020-07-14,Active
+CUST0206,Customer 0206 Sdn. Bhd.,Retail,Perak,30000,2019-05-17,Active
+CUST0207,Customer 0207 Sdn. Bhd.,Corporate,Selangor,20000,2022-08-31,Active
+CUST0208,Customer 0208,Corporate,Penang,10000,2023-02-07,Active
+CUST0209,Customer 0209 Sdn. Bhd.,SME,Johor,20000,2024-05-27,Inactive
+CUST0210,Customer 0210 Sdn. Bhd.,SME,Negeri Sembilan,5000,2024-04-02,Inactive
+CUST0211,Customer 0211 Sdn. Bhd.,Corporate,Penang,100000,2023-06-16,Inactive
+CUST0212,Customer 0212,SME,Selangor,30000,2019-02-27,Active
+CUST0213,Customer 0213 Sdn. Bhd.,Retail,Pahang,20000,2021-12-09,Active
+CUST0214,Customer 0214 Sdn. Bhd.,SME,Selangor,100000,2021-08-15,Active
+CUST0215,Customer 0215 Sdn. Bhd.,SME,Sarawak,10000,2019-09-16,Active
+CUST0216,Customer 0216,Online,Perak,100000,2023-07-31,Active
+CUST0217,Customer 0217 Sdn. Bhd.,Retail,Kuala Lumpur,20000,2024-07-10,Active
+CUST0218,Customer 0218 Sdn. Bhd.,Corporate,Sabah,10000,2023-05-11,Active
+CUST0219,Customer 0219 Sdn. Bhd.,Online,Sarawak,100000,2020-09-24,Active
+CUST0220,Customer 0220,Retail,Pahang,50000,2023-07-30,Active
+CUST0221,Customer 0221 Sdn. Bhd.,SME,Kuala Lumpur,100000,2023-02-26,Active
+CUST0222,Customer 0222 Sdn. Bhd.,Online,Penang,20000,2020-02-11,Inactive
+CUST0223,Customer 0223 Sdn. Bhd.,SME,Sabah,100000,2023-01-09,Active
+CUST0224,Customer 0224,SME,Penang,5000,2024-02-06,Active
+CUST0225,Customer 0225 Sdn. Bhd.,Corporate,Sarawak,5000,2019-07-27,Active
+CUST0226,Customer 0226 Sdn. Bhd.,Corporate,Johor,50000,2021-04-20,Active
+CUST0227,Customer 0227 Sdn. Bhd.,Corporate,Sarawak,10000,2021-08-12,Active
+CUST0228,Customer 0228,Corporate,Sarawak,5000,2022-02-09,Active
+CUST0229,Customer 0229 Sdn. Bhd.,Corporate,Johor,50000,2021-10-23,Active
+CUST0230,Customer 0230 Sdn. Bhd.,Retail,Kuala Lumpur,10000,2019-03-02,Active
+CUST0231,Customer 0231 Sdn. Bhd.,Corporate,Sarawak,20000,2019-03-06,Active
+CUST0232,Customer 0232,Retail,Johor,100000,2023-09-21,Active
+CUST0233,Customer 0233 Sdn. Bhd.,Retail,Pahang,30000,2023-01-22,Active
+CUST0234,Customer 0234 Sdn. Bhd.,Retail,Pahang,50000,2021-06-26,Active
+CUST0235,Customer 0235 Sdn. Bhd.,Retail,Sabah,20000,2024-02-20,Active
+CUST0236,Customer 0236,Retail,Kuala Lumpur,30000,2023-07-04,Active
+CUST0237,Customer 0237 Sdn. Bhd.,Retail,Pahang,100000,2023-12-22,Active
+CUST0238,Customer 0238 Sdn. Bhd.,Retail,Negeri Sembilan,50000,2020-08-30,Active
+CUST0239,Customer 0239 Sdn. Bhd.,SME,Sarawak,100000,2022-08-24,Active
+CUST0240,Customer 0240,SME,Pahang,50000,2023-10-29,Active
+CUST0241,Customer 0241 Sdn. Bhd.,Retail,Sabah,100000,2021-05-30,Active
+CUST0242,Customer 0242 Sdn. Bhd.,Corporate,Melaka,20000,2024-02-01,Active
+CUST0243,Customer 0243 Sdn. Bhd.,Retail,Negeri Sembilan,30000,2022-07-04,Active
+CUST0244,Customer 0244,SME,Johor,100000,2024-04-26,Active
+CUST0245,Customer 0245 Sdn. Bhd.,Retail,Selangor,30000,2020-01-31,Active
+CUST0246,Customer 0246 Sdn. Bhd.,SME,Johor,50000,2019-09-03,Active
+CUST0247,Customer 0247 Sdn. Bhd.,SME,Selangor,30000,2022-12-19,Active
+CUST0248,Customer 0248,Online,Kuala Lumpur,20000,2022-07-03,Active
+CUST0249,Customer 0249 Sdn. Bhd.,Corporate,Johor,100000,2024-05-29,Active
+CUST0250,Customer 0250 Sdn. Bhd.,Retail,Negeri Sembilan,50000,2023-02-14,Active
+CUST0251,Customer 0251 Sdn. Bhd.,SME,Sarawak,10000,2023-10-24,Active
+CUST0252,Customer 0252,Retail,Sarawak,100000,2021-12-31,Active
+CUST0253,Customer 0253 Sdn. Bhd.,SME,Perak,20000,2022-12-08,Active
+CUST0254,Customer 0254 Sdn. Bhd.,Corporate,Sarawak,100000,2023-06-30,Active
+CUST0255,Customer 0255 Sdn. Bhd.,Retail,Selangor,100000,2021-05-31,Active
+CUST0256,Customer 0256,Online,Negeri Sembilan,10000,2023-02-24,Active
+CUST0257,Customer 0257 Sdn. Bhd.,SME,Sarawak,50000,2019-12-14,Active
+CUST0258,Customer 0258 Sdn. Bhd.,Corporate,Johor,50000,2019-07-23,Active
+CUST0259,Customer 0259 Sdn. Bhd.,SME,Pahang,100000,2023-10-03,Active
+CUST0260,Customer 0260,Online,Melaka,20000,2021-06-01,Active
+CUST0261,Customer 0261 Sdn. Bhd.,Retail,Negeri Sembilan,30000,2020-03-30,Active
+CUST0262,Customer 0262 Sdn. Bhd.,Online,Sabah,100000,2022-06-17,Active
+CUST0263,Customer 0263 Sdn. Bhd.,Online,Sarawak,5000,2019-02-01,Active
+CUST0264,Customer 0264,Corporate,Johor,20000,2022-03-31,Active
+CUST0265,Customer 0265 Sdn. Bhd.,Retail,Pahang,100000,2023-10-30,Active
+CUST0266,Customer 0266 Sdn. Bhd.,Online,Sabah,100000,2021-07-31,Active
+CUST0267,Customer 0267 Sdn. Bhd.,SME,Selangor,30000,2019-06-23,Active
+CUST0268,Customer 0268,Online,Selangor,20000,2023-10-25,Active
+CUST0269,Customer 0269 Sdn. Bhd.,Online,Perak,5000,2023-07-18,Active
+CUST0270,Customer 0270 Sdn. Bhd.,SME,Johor,50000,2024-02-28,Active
+CUST0271,Customer 0271 Sdn. Bhd.,SME,Selangor,30000,2020-03-09,Active
+CUST0272,Customer 0272,Online,Sabah,5000,2023-06-10,Active
+CUST0273,Customer 0273 Sdn. Bhd.,SME,Penang,20000,2020-11-19,Active
+CUST0274,Customer 0274 Sdn. Bhd.,Retail,Sabah,50000,2021-03-05,Active
+CUST0275,Customer 0275 Sdn. Bhd.,SME,Negeri Sembilan,100000,2020-08-27,Active
+CUST0276,Customer 0276,Corporate,Perak,10000,2020-12-11,Active
+CUST0277,Customer 0277 Sdn. Bhd.,Retail,Johor,100000,2024-07-16,Active
+CUST0278,Customer 0278 Sdn. Bhd.,Online,Sarawak,100000,2022-08-16,Active
+CUST0279,Customer 0279 Sdn. Bhd.,SME,Johor,30000,2019-10-07,Active
+CUST0280,Customer 0280,SME,Perak,50000,2019-08-19,Active
+CUST0281,Customer 0281 Sdn. Bhd.,Retail,Perak,30000,2024-01-26,Active
+CUST0282,Customer 0282 Sdn. Bhd.,SME,Perak,5000,2020-01-05,Active
+CUST0283,Customer 0283 Sdn. Bhd.,Online,Pahang,50000,2019-06-18,Active
+CUST0284,Customer 0284,Corporate,Negeri Sembilan,50000,2024-05-02,Active
+CUST0285,Customer 0285 Sdn. Bhd.,Retail,Pahang,5000,2022-11-07,Inactive
+CUST0286,Customer 0286 Sdn. Bhd.,Retail,Sabah,100000,2020-12-07,Active
+CUST0287,Customer 0287 Sdn. Bhd.,Online,Pahang,50000,2020-10-12,Active
+CUST0288,Customer 0288,SME,Melaka,30000,2022-10-17,Active
+CUST0289,Customer 0289 Sdn. Bhd.,Retail,Negeri Sembilan,5000,2022-09-12,Active
+CUST0290,Customer 0290 Sdn. Bhd.,Online,Perak,20000,2020-09-07,Active
+CUST0291,Customer 0291 Sdn. Bhd.,Corporate,Negeri Sembilan,20000,2023-05-25,Active
+CUST0292,Customer 0292,Retail,Perak,50000,2023-03-23,Active
+CUST0293,Customer 0293 Sdn. Bhd.,SME,Johor,100000,2020-01-18,Active
+CUST0294,Customer 0294 Sdn. Bhd.,Online,Sabah,20000,2019-03-16,Active
+CUST0295,Customer 0295 Sdn. Bhd.,Corporate,Penang,20000,2024-06-14,Active
+CUST0296,Customer 0296,Corporate,Johor,5000,2022-04-26,Active
+CUST0297,Customer 0297 Sdn. Bhd.,Retail,Sabah,50000,2019-06-04,Active
+CUST0298,Customer 0298 Sdn. Bhd.,Corporate,Sarawak,30000,2020-09-23,Active
+CUST0299,Customer 0299 Sdn. Bhd.,Corporate,Pahang,5000,2023-08-10,Active
+CUST0300,Customer 0300,Corporate,Pahang,50000,2022-03-13,Active
+CUST0301,Customer 0301 Sdn. Bhd.,Online,Penang,50000,2021-09-06,Active
+CUST0302,Customer 0302 Sdn. Bhd.,Online,Penang,20000,2023-12-10,Active
+CUST0303,Customer 0303 Sdn. Bhd.,SME,Melaka,50000,2023-09-11,Inactive
+CUST0304,Customer 0304,Corporate,Sarawak,10000,2021-10-21,Active
+CUST0305,Customer 0305 Sdn. Bhd.,Online,Negeri Sembilan,50000,2020-02-25,Active
+CUST0306,Customer 0306 Sdn. Bhd.,Retail,Perak,5000,2020-10-18,Active
+CUST0307,Customer 0307 Sdn. Bhd.,Corporate,Melaka,5000,2021-06-28,Active
+CUST0308,Customer 0308,SME,Kuala Lumpur,30000,2019-08-07,Active
+CUST0309,Customer 0309 Sdn. Bhd.,SME,Penang,30000,2019-12-01,Active
+CUST0310,Customer 0310 Sdn. Bhd.,Retail,Negeri Sembilan,5000,2022-10-05,Active
+CUST0311,Customer 0311 Sdn. Bhd.,Corporate,Kuala Lumpur,20000,2024-04-19,Active
+CUST0312,Customer 0312,Corporate,Pahang,30000,2019-01-22,Active
+CUST0313,Customer 0313 Sdn. Bhd.,Retail,Perak,10000,2020-09-04,Active
+CUST0314,Customer 0314 Sdn. Bhd.,Online,Selangor,20000,2021-08-31,Active
+CUST0315,Customer 0315 Sdn. Bhd.,Retail,Penang,30000,2024-02-16,Active
+CUST0316,Customer 0316,Online,Sarawak,50000,2019-03-09,Active
+CUST0317,Customer 0317 Sdn. Bhd.,Corporate,Johor,20000,2023-10-25,Active
+CUST0318,Customer 0318 Sdn. Bhd.,SME,Penang,50000,2023-09-03,Active
+CUST0319,Customer 0319 Sdn. Bhd.,Retail,Sabah,20000,2019-10-05,Inactive
+CUST0320,Customer 0320,Retail,Melaka,30000,2019-06-28,Active
+CUST0321,Customer 0321 Sdn. Bhd.,SME,Perak,100000,2019-03-08,Active
+CUST0322,Customer 0322 Sdn. Bhd.,Retail,Negeri Sembilan,10000,2020-02-29,Active
+CUST0323,Customer 0323 Sdn. Bhd.,SME,Johor,5000,2022-12-14,Active
+CUST0324,Customer 0324,Corporate,Pahang,100000,2024-05-14,Active
+CUST0325,Customer 0325 Sdn. Bhd.,Corporate,Selangor,100000,2024-02-18,Active
+CUST0326,Customer 0326 Sdn. Bhd.,Corporate,Kuala Lumpur,10000,2019-06-21,Active
+CUST0327,Customer 0327 Sdn. Bhd.,SME,Sabah,30000,2024-04-23,Active
+CUST0328,Customer 0328,Corporate,Perak,20000,2019-07-15,Active
+CUST0329,Customer 0329 Sdn. Bhd.,SME,Perak,5000,2023-02-16,Active
+CUST0330,Customer 0330 Sdn. Bhd.,Online,Pahang,30000,2022-10-20,Inactive
+CUST0331,Customer 0331 Sdn. Bhd.,Online,Pahang,20000,2021-12-28,Active
+CUST0332,Customer 0332,Online,Selangor,30000,2021-01-09,Active
+CUST0333,Customer 0333 Sdn. Bhd.,SME,Selangor,5000,2022-09-05,Active
+CUST0334,Customer 0334 Sdn. Bhd.,SME,Pahang,50000,2023-10-12,Active
+CUST0335,Customer 0335 Sdn. Bhd.,Online,Negeri Sembilan,30000,2019-06-23,Active
+CUST0336,Customer 0336,SME,Sarawak,30000,2022-01-29,Active
+CUST0337,Customer 0337 Sdn. Bhd.,Retail,Selangor,100000,2023-07-22,Active
+CUST0338,Customer 0338 Sdn. Bhd.,Corporate,Kuala Lumpur,10000,2023-11-30,Active
+CUST0339,Customer 0339 Sdn. Bhd.,Retail,Penang,100000,2023-02-09,Active
+CUST0340,Customer 0340,Retail,Sarawak,10000,2024-01-17,Active
+CUST0341,Customer 0341 Sdn. Bhd.,SME,Pahang,5000,2020-07-17,Active
+CUST0342,Customer 0342 Sdn. Bhd.,Online,Negeri Sembilan,100000,2022-02-15,Active
+CUST0343,Customer 0343 Sdn. Bhd.,Retail,Kuala Lumpur,100000,2021-02-01,Active
+CUST0344,Customer 0344,Online,Sabah,5000,2021-12-08,Active
+CUST0345,Customer 0345 Sdn. Bhd.,Online,Penang,50000,2022-03-15,Active
+CUST0346,Customer 0346 Sdn. Bhd.,Online,Penang,5000,2020-07-09,Active
+CUST0347,Customer 0347 Sdn. Bhd.,Online,Johor,100000,2023-12-29,Inactive
+CUST0348,Customer 0348,SME,Negeri Sembilan,100000,2019-09-23,Active
+CUST0349,Customer 0349 Sdn. Bhd.,SME,Perak,10000,2020-12-14,Active
+CUST0350,Customer 0350 Sdn. Bhd.,Corporate,Selangor,10000,2020-07-22,Active
+CUST0351,Customer 0351 Sdn. Bhd.,Online,Kuala Lumpur,20000,2023-02-20,Active
+CUST0352,Customer 0352,Corporate,Sarawak,5000,2019-09-27,Active
+CUST0353,Customer 0353 Sdn. Bhd.,Online,Sabah,30000,2023-08-05,Active
+CUST0354,Customer 0354 Sdn. Bhd.,Retail,Johor,20000,2019-10-31,Active
+CUST0355,Customer 0355 Sdn. Bhd.,SME,Johor,50000,2021-01-15,Active
+CUST0356,Customer 0356,Corporate,Melaka,50000,2019-08-15,Active
+CUST0357,Customer 0357 Sdn. Bhd.,Corporate,Perak,10000,2020-10-25,Active
+CUST0358,Customer 0358 Sdn. Bhd.,Corporate,Negeri Sembilan,50000,2022-03-09,Active
+CUST0359,Customer 0359 Sdn. Bhd.,SME,Penang,100000,2022-01-29,Active
+CUST0360,Customer 0360,SME,Sarawak,50000,2020-01-18,Active
+CUST0361,Customer 0361 Sdn. Bhd.,Corporate,Sarawak,50000,2020-09-23,Active
+CUST0362,Customer 0362 Sdn. Bhd.,SME,Sarawak,5000,2019-04-27,Active
+CUST0363,Customer 0363 Sdn. Bhd.,SME,Penang,50000,2023-09-03,Active
+CUST0364,Customer 0364,Retail,Pahang,100000,2022-04-01,Active
+CUST0365,Customer 0365 Sdn. Bhd.,SME,Pahang,10000,2023-07-22,Active
+CUST0366,Customer 0366 Sdn. Bhd.,Retail,Kuala Lumpur,10000,2023-12-06,Active
+CUST0367,Customer 0367 Sdn. Bhd.,Online,Penang,20000,2020-08-11,Active
+CUST0368,Customer 0368,SME,Negeri Sembilan,30000,2020-06-19,Active
+CUST0369,Customer 0369 Sdn. Bhd.,Retail,Negeri Sembilan,10000,2024-03-25,Active
+CUST0370,Customer 0370 Sdn. Bhd.,Online,Penang,10000,2020-02-01,Active
+CUST0371,Customer 0371 Sdn. Bhd.,Online,Sarawak,30000,2021-10-13,Inactive
+CUST0372,Customer 0372,Corporate,Negeri Sembilan,50000,2022-07-04,Active
+CUST0373,Customer 0373 Sdn. Bhd.,Corporate,Pahang,50000,2024-03-27,Active
+CUST0374,Customer 0374 Sdn. Bhd.,SME,Pahang,5000,2020-01-04,Active
+CUST0375,Customer 0375 Sdn. Bhd.,Online,Penang,10000,2022-12-16,Active
+CUST0376,Customer 0376,SME,Pahang,50000,2024-04-11,Active
+CUST0377,Customer 0377 Sdn. Bhd.,Retail,Selangor,30000,2020-07-02,Active
+CUST0378,Customer 0378 Sdn. Bhd.,SME,Melaka,20000,2019-07-05,Active
+CUST0379,Customer 0379 Sdn. Bhd.,Corporate,Negeri Sembilan,50000,2022-03-28,Active
+CUST0380,Customer 0380,Online,Sabah,20000,2020-05-01,Active
+CUST0381,Customer 0381 Sdn. Bhd.,Retail,Melaka,20000,2022-10-20,Active
+CUST0382,Customer 0382 Sdn. Bhd.,SME,Johor,10000,2024-09-16,Active
+CUST0383,Customer 0383 Sdn. Bhd.,Retail,Kuala Lumpur,5000,2020-07-15,Active
+CUST0384,Customer 0384,Online,Sabah,30000,2020-09-02,Active
+CUST0385,Customer 0385 Sdn. Bhd.,Corporate,Negeri Sembilan,50000,2022-07-28,Active
+CUST0386,Customer 0386 Sdn. Bhd.,SME,Sarawak,20000,2024-09-08,Active
+CUST0387,Customer 0387 Sdn. Bhd.,Online,Sarawak,20000,2024-04-29,Active
+CUST0388,Customer 0388,SME,Negeri Sembilan,100000,2020-03-24,Inactive
+CUST0389,Customer 0389 Sdn. Bhd.,SME,Kuala Lumpur,50000,2024-04-27,Active
+CUST0390,Customer 0390 Sdn. Bhd.,Corporate,Kuala Lumpur,50000,2024-05-21,Active
+CUST0391,Customer 0391 Sdn. Bhd.,Online,Johor,100000,2021-09-19,Active
+CUST0392,Customer 0392,Retail,Penang,5000,2023-12-12,Active
+CUST0393,Customer 0393 Sdn. Bhd.,Corporate,Melaka,100000,2021-04-15,Active
+CUST0394,Customer 0394 Sdn. Bhd.,Online,Kuala Lumpur,100000,2020-07-19,Active
+CUST0395,Customer 0395 Sdn. Bhd.,SME,Pahang,50000,2023-03-24,Active
+CUST0396,Customer 0396,Corporate,Pahang,50000,2022-11-03,Active
+CUST0397,Customer 0397 Sdn. Bhd.,SME,Sarawak,30000,2021-02-26,Inactive
+CUST0398,Customer 0398 Sdn. Bhd.,SME,Sabah,20000,2021-07-10,Active
+CUST0399,Customer 0399 Sdn. Bhd.,SME,Perak,100000,2021-04-29,Active
+CUST0400,Customer 0400,Online,Negeri Sembilan,30000,2022-11-29,Active
+CUST0401,Customer 0401 Sdn. Bhd.,SME,Perak,5000,2023-04-05,Active
+CUST0402,Customer 0402 Sdn. Bhd.,Online,Negeri Sembilan,10000,2022-04-04,Active
+CUST0403,Customer 0403 Sdn. Bhd.,Retail,Negeri Sembilan,30000,2021-11-16,Active
+CUST0404,Customer 0404,Corporate,Penang,50000,2022-01-15,Active
+CUST0405,Customer 0405 Sdn. Bhd.,SME,Johor,5000,2021-09-07,Active
+CUST0406,Customer 0406 Sdn. Bhd.,Corporate,Penang,5000,2020-02-15,Active
+CUST0407,Customer 0407 Sdn. Bhd.,Online,Selangor,100000,2020-07-17,Active
+CUST0408,Customer 0408,Corporate,Melaka,100000,2024-05-02,Active
+CUST0409,Customer 0409 Sdn. Bhd.,Corporate,Perak,20000,2022-03-15,Active
+CUST0410,Customer 0410 Sdn. Bhd.,Retail,Sarawak,10000,2019-06-02,Active
+CUST0411,Customer 0411 Sdn. Bhd.,Corporate,Melaka,10000,2019-05-29,Inactive
+CUST0412,Customer 0412,Online,Pahang,10000,2022-03-31,Active
+CUST0413,Customer 0413 Sdn. Bhd.,Retail,Perak,50000,2020-03-15,Active
+CUST0414,Customer 0414 Sdn. Bhd.,SME,Perak,30000,2024-07-16,Active
+CUST0415,Customer 0415 Sdn. Bhd.,Corporate,Sabah,30000,2022-01-22,Active
+CUST0416,Customer 0416,Retail,Negeri Sembilan,10000,2024-02-23,Active
+CUST0417,Customer 0417 Sdn. Bhd.,Corporate,Kuala Lumpur,100000,2022-10-12,Active
+CUST0418,Customer 0418 Sdn. Bhd.,Corporate,Johor,50000,2023-07-19,Active
+CUST0419,Customer 0419 Sdn. Bhd.,SME,Selangor,30000,2020-01-26,Active
+CUST0420,Customer 0420,Corporate,Pahang,20000,2021-10-13,Active
+CUST0421,Customer 0421 Sdn. Bhd.,Online,Penang,30000,2021-12-29,Inactive
+CUST0422,Customer 0422 Sdn. Bhd.,SME,Sarawak,100000,2019-02-16,Active
+CUST0423,Customer 0423 Sdn. Bhd.,SME,Penang,5000,2020-04-29,Active
+CUST0424,Customer 0424,Corporate,Melaka,100000,2024-08-20,Active
+CUST0425,Customer 0425 Sdn. Bhd.,SME,Selangor,100000,2022-04-23,Active
+CUST0426,Customer 0426 Sdn. Bhd.,Corporate,Penang,10000,2024-05-12,Active
+CUST0427,Customer 0427 Sdn. Bhd.,SME,Melaka,100000,2024-04-12,Active
+CUST0428,Customer 0428,Corporate,Penang,100000,2019-12-02,Active
+CUST0429,Customer 0429 Sdn. Bhd.,SME,Selangor,50000,2020-04-04,Active
+CUST0430,Customer 0430 Sdn. Bhd.,Corporate,Sarawak,50000,2020-09-05,Active
+CUST0431,Customer 0431 Sdn. Bhd.,Online,Selangor,100000,2021-04-21,Active
+CUST0432,Customer 0432,Online,Selangor,50000,2023-12-30,Active
+CUST0433,Customer 0433 Sdn. Bhd.,Online,Johor,50000,2023-08-29,Active
+CUST0434,Customer 0434 Sdn. Bhd.,Retail,Sabah,30000,2022-06-16,Active
+CUST0435,Customer 0435 Sdn. Bhd.,Online,Perak,5000,2021-06-11,Active
+CUST0436,Customer 0436,Retail,Melaka,20000,2019-09-19,Active
+CUST0437,Customer 0437 Sdn. Bhd.,Retail,Selangor,30000,2019-05-10,Active
+CUST0438,Customer 0438 Sdn. Bhd.,Corporate,Johor,100000,2023-09-18,Active
+CUST0439,Customer 0439 Sdn. Bhd.,Online,Pahang,30000,2023-03-19,Active
+CUST0440,Customer 0440,Corporate,Negeri Sembilan,5000,2021-01-01,Inactive
+CUST0441,Customer 0441 Sdn. Bhd.,Online,Sabah,10000,2021-07-01,Active
+CUST0442,Customer 0442 Sdn. Bhd.,Retail,Perak,30000,2023-10-04,Active
+CUST0443,Customer 0443 Sdn. Bhd.,Corporate,Penang,30000,2022-11-18,Active
+CUST0444,Customer 0444,Corporate,Selangor,5000,2023-09-14,Active
+CUST0445,Customer 0445 Sdn. Bhd.,Retail,Penang,10000,2019-10-03,Active
+CUST0446,Customer 0446 Sdn. Bhd.,Retail,Pahang,50000,2019-07-19,Active
+CUST0447,Customer 0447 Sdn. Bhd.,Retail,Melaka,30000,2021-08-17,Active
+CUST0448,Customer 0448,Retail,Johor,50000,2022-03-30,Active
+CUST0449,Customer 0449 Sdn. Bhd.,SME,Sarawak,50000,2022-08-06,Active
+CUST0450,Customer 0450 Sdn. Bhd.,Corporate,Sabah,10000,2023-08-21,Active
+CUST0451,Customer 0451 Sdn. Bhd.,Retail,Sabah,50000,2020-12-18,Active
+CUST0452,Customer 0452,Online,Sabah,30000,2019-07-12,Inactive
+CUST0453,Customer 0453 Sdn. Bhd.,Online,Sabah,20000,2023-09-02,Active
+CUST0454,Customer 0454 Sdn. Bhd.,SME,Melaka,10000,2024-04-23,Active
+CUST0455,Customer 0455 Sdn. Bhd.,Corporate,Perak,100000,2020-08-14,Active
+CUST0456,Customer 0456,Retail,Sabah,30000,2023-09-03,Active
+CUST0457,Customer 0457 Sdn. Bhd.,Corporate,Melaka,10000,2021-11-10,Active
+CUST0458,Customer 0458 Sdn. Bhd.,Retail,Pahang,20000,2020-01-14,Active
+CUST0459,Customer 0459 Sdn. Bhd.,Corporate,Kuala Lumpur,20000,2023-03-25,Active
+CUST0460,Customer 0460,Retail,Selangor,10000,2021-06-07,Active
+CUST0461,Customer 0461 Sdn. Bhd.,SME,Perak,5000,2021-05-17,Active
+CUST0462,Customer 0462 Sdn. Bhd.,Retail,Pahang,10000,2021-04-17,Active
+CUST0463,Customer 0463 Sdn. Bhd.,Corporate,Sabah,20000,2022-03-05,Active
+CUST0464,Customer 0464,SME,Perak,20000,2023-01-13,Active
+CUST0465,Customer 0465 Sdn. Bhd.,Online,Pahang,5000,2024-04-07,Active
+CUST0466,Customer 0466 Sdn. Bhd.,SME,Penang,20000,2022-07-05,Active
+CUST0467,Customer 0467 Sdn. Bhd.,Corporate,Johor,5000,2021-12-04,Active
+CUST0468,Customer 0468,Online,Perak,10000,2021-03-14,Active
+CUST0469,Customer 0469 Sdn. Bhd.,Online,Sarawak,10000,2024-08-07,Active
+CUST0470,Customer 0470 Sdn. Bhd.,SME,Perak,30000,2024-07-02,Active
+CUST0471,Customer 0471 Sdn. Bhd.,SME,Johor,10000,2024-06-23,Active
+CUST0472,Customer 0472,Retail,Sabah,5000,2019-11-01,Active
+CUST0473,Customer 0473 Sdn. Bhd.,Retail,Kuala Lumpur,30000,2020-07-17,Active
+CUST0474,Customer 0474 Sdn. Bhd.,Corporate,Selangor,100000,2020-09-10,Active
+CUST0475,Customer 0475 Sdn. Bhd.,Online,Negeri Sembilan,5000,2024-06-02,Active
+CUST0476,Customer 0476,Retail,Kuala Lumpur,50000,2023-08-12,Active
+CUST0477,Customer 0477 Sdn. Bhd.,SME,Sabah,20000,2019-03-12,Active
+CUST0478,Customer 0478 Sdn. Bhd.,Online,Johor,5000,2020-01-30,Active
+CUST0479,Customer 0479 Sdn. Bhd.,Corporate,Penang,50000,2021-10-30,Active
+CUST0480,Customer 0480,SME,Melaka,5000,2023-03-09,Inactive
+CUST0481,Customer 0481 Sdn. Bhd.,Online,Sarawak,10000,2021-07-14,Active
+CUST0482,Customer 0482 Sdn. Bhd.,Retail,Kuala Lumpur,5000,2023-07-19,Active
+CUST0483,Customer 0483 Sdn. Bhd.,Online,Kuala Lumpur,100000,2019-02-08,Active
+CUST0484,Customer 0484,Retail,Pahang,30000,2022-09-18,Active
+CUST0485,Customer 0485 Sdn. Bhd.,Retail,Sabah,5000,2021-07-30,Active
+CUST0486,Customer 0486 Sdn. Bhd.,Online,Perak,5000,2019-11-01,Active
+CUST0487,Customer 0487 Sdn. Bhd.,SME,Sabah,50000,2019-05-15,Active
+CUST0488,Customer 0488,SME,Kuala Lumpur,10000,2020-08-13,Active
+CUST0489,Customer 0489 Sdn. Bhd.,Online,Selangor,20000,2020-10-27,Active
+CUST0490,Customer 0490 Sdn. Bhd.,Online,Sabah,20000,2023-04-22,Active
+CUST0491,Customer 0491 Sdn. Bhd.,Corporate,Selangor,50000,2022-11-17,Active
+CUST0492,Customer 0492,Online,Penang,5000,2022-10-27,Active
+CUST0493,Customer 0493 Sdn. Bhd.,Online,Negeri Sembilan,5000,2022-01-24,Active
+CUST0494,Customer 0494 Sdn. Bhd.,Online,Pahang,10000,2022-12-28,Active
+CUST0495,Customer 0495 Sdn. Bhd.,Online,Melaka,10000,2023-04-06,Active
+CUST0496,Customer 0496,SME,Penang,100000,2019-10-29,Active
+CUST0497,Customer 0497 Sdn. Bhd.,Corporate,Melaka,100000,2020-09-23,Active
+CUST0498,Customer 0498 Sdn. Bhd.,SME,Negeri Sembilan,5000,2020-01-10,Active
+CUST0499,Customer 0499 Sdn. Bhd.,SME,Pahang,20000,2022-01-09,Active
+CUST0500,Customer 0500,Retail,Johor,30000,2024-01-13,Active
